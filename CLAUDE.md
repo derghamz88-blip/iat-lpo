@@ -1,5 +1,7 @@
 # CLAUDE.md — iat-lpo (IAT LPO web app)
 
+> **Read first:** the private repo `derghamz88-blip/iat-hub` (CLAUDE.md there) is the entry point and full map of all IAT apps; then come back here.
+
 Single `index.html` (+ PWA files `manifest.webmanifest`, `sw.js`, icons), GitHub Pages: derghamz88-blip.github.io/iat-lpo. Live on merge.
 
 ## What it does
@@ -28,3 +30,4 @@ Any PR that changes how this app works, a rule, a file location or a definition 
 
 ## Recent changes
 - 2026-12-20: Cleaned the text (stray escape marks, spacing); added "Keep this file current" and this log.
+- 2026-12-20: Added the "Read first" pointer to the private iat-hub repo (map of all apps).
